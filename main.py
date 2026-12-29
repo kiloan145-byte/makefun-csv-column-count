@@ -18,6 +18,7 @@ Grader I/O: read /input/<id>.in (MAKEFUN_INPUT_DIR when set), write
 /output/<id>.out (MAKEFUN_OUTPUT_DIR when set). With no input file,
 fall back to stdin/stdout for a local sample check.
 """
+# First to pass: CSV column count
 import os
 import sys
 
